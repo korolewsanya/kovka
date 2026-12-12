@@ -111,9 +111,9 @@
 
 ### 🔗 Демо и ссылки
 
-- 🌐 **Сайт (витрина):** [ваш-домен.ru](https://ваш-домен.ru)
-- 🌐 **Админка/CRM:** [ваш-домен.ru/admin](https://ваш-домен.ru/admin)
-- 📱 **Google Play:** [ссылка на приложение](https://play.google.com/store/apps/details?id=ваш.package)
+- 🌐 **Сайт (витрина):** [https://kovka.itsanek.ru/](https://kovka.itsanek.ru/)
+- 🌐 **Админка/CRM:** [https://kovka.itsanek.ru/Kovka_CRM/](https://kovka.itsanek.ru/Kovka_CRM/)
+- 📱 **RuStore:** [ссылка на приложение](https://www.rustore.ru/catalog/app/com.example.kovkademo)
 - 📂 **GitHub (приложение):** https://github.com/korolewsanya/kovka-android
 
 #### 🔑 Единый доступ для тестирования
