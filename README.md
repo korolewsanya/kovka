@@ -113,7 +113,7 @@
 
 - 🌐 **Сайт (витрина):** [https://kovka.itsanek.ru/](https://kovka.itsanek.ru/)
 - 🌐 **Админка/CRM:** [https://kovka.itsanek.ru/Kovka_CRM/](https://kovka.itsanek.ru/Kovka_CRM/)
-- 📱 **RuStore:** [ссылка на приложение](https://www.rustore.ru/catalog/app/com.example.kovkademo)
+- 📱 **RuStore:** [https://www.rustore.ru/catalog/app/com.example.kovkademo](https://www.rustore.ru/catalog/app/com.example.kovkademo)
 - 📂 **GitHub (приложение):** https://github.com/korolewsanya/kovka-android
 
 #### 🔑 Единый доступ для тестирования
